@@ -7,7 +7,8 @@ Placement works by detecting when a block entity is placed containing a specific
 {BlockEntityTag:{Items:[{id:\"minecraft:stone\",Count:1b,Slot:0b,tag:{smithed:{block:{id:\"example:block\"}}}}]}}
 ```
 ## Handle the placement
-1) Create a main ``handler`` function, this function runs at the block that was placed. The original blocks information is preserved, thus checking its block state is possible. Example:
+1) Create a main ``handler`` function, this function runs at the block that was placed. The original blocks information is preserved, thus checking its block state is possible. 
+    - Example:
 ```mcfunction
 @tag smithed:core/place_block
 execute if storage smd:core blockApi{id:”example:test”} run function {
@@ -15,5 +16,6 @@ execute if storage smd:core blockApi{id:”example:test”} run function {
     setblock ~ ~ ~ barrel replace
 }
 ```
+    - I recommend placing all of your block placement logic within this handler function
 ## Troubleshooting
 If a particle appears when the block is placed, that means your pack isn’t handling the original block entity properly. Setting your ``smd.logLevel`` to atleast 1 will show you the warning message in chat.
