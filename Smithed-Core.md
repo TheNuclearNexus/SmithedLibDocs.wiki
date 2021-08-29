@@ -1,5 +1,4 @@
-# Smithed Core
-**Core** is the most important library in the collection, **Core** provides many necessary features to other libraries.
+**[Core](https://github.com/TheNuclearNexus/SmithedCore)** is the most important library in the collection, **Core** provides many necessary features to other libraries.
 
 Smithed Core
 - Blocks
