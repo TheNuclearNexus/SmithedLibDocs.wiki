@@ -16,6 +16,7 @@ execute if storage smd:core blockApi{id:”example:test”} run function {
     setblock ~ ~ ~ barrel replace
 }
 ```
-    - I recommend placing all of your block placement logic within this handler function
+
+I recommend placing all of your block placement logic within this handler function
 ## Troubleshooting
 If a particle appears when the block is placed, that means your pack isn’t handling the original block entity properly. Setting your ``smd.logLevel`` to atleast 1 will show you the warning message in chat.
