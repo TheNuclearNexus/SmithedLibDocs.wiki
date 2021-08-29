@@ -1,5 +1,5 @@
 [Home](Home)
 
 Libraries
-- [Smithed Core](Smithed Core)
-- [Smithed Crafter](Smithed Crafter)
+- [Smithed Core](Smithed_Core)
+- [Smithed Crafter](Smithed_Crafter)
