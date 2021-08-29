@@ -2,7 +2,7 @@
 
 # Features
 ## Blocks
-- Custom Block Placement ``ICY105``
+- [Custom Block Placement](Custom-Block-Placement) ``ICY105``
 ## Items
 - Durability ``ICY105``
 ## Entities
