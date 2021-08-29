@@ -10,8 +10,8 @@ If you see ``name`` after a feature, thats a credit to the person whose code was
 ### ``@tag``s
 ``@tag``s mean that the function is being ran from the following tag. For example ``@tag minecraft:tick``
 ### function {``code``}
-These inline functions simply represent the contents of the function being called. Example ```mcfunction
+These inline functions simply represent the contents of the function being called. Example 
+```
 execute if score player dummy matches 1 run function {
     say ran
-}
-```
+}```
