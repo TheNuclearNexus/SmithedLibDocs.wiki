@@ -7,7 +7,11 @@ Placement works by detecting when a block entity is placed containing a specific
 {BlockEntityTag:{Items:[{id:\"minecraft:stone\",Count:1b,Slot:0b,tag:{smithed:{block:{id:\"example:block\"}}}}]}}
 ```
 ## Handle the placement
-1) Create a main ``handler`` function
+1) Create a main ``handler`` function, this function runs at the block that was placed. The original blocks information is preserved, thus checking its block state is possible. Example:
 ```mcfunction
 @tag smithed:core/place_block
+execute if storage smd:core blockApi{id:”example:test”} run function {
+    summon armor_stand ~ ~ ~
+    setblock ~ ~ ~ barrel replace
+}
 ```
